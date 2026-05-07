@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pixel Bomb Arena</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-panel" aria-label="Pixel Bomb Arena">
+        <div class="hud">
+          <div>
+            <span class="label">Can</span>
+            <strong id="lives">3</strong>
+          </div>
+          <div>
+            <span class="label">Bomba</span>
+            <strong id="bombs">1</strong>
+          </div>
+          <div>
+            <span class="label">Alev</span>
+            <strong id="range">2</strong>
+          </div>
+          <div>
+            <span class="label">Skor</span>
+            <strong id="score">0</strong>
+          </div>
+        </div>
+
+        <canvas id="game" width="832" height="704" aria-label="Oyun alanı"></canvas>
+
+        <div class="controls">
+          <span>WASD / Oklar</span>
+          <span>Hareket</span>
+          <span>Space</span>
+          <span>Bomba</span>
+          <span>R</span>
+          <span>Yeniden</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
